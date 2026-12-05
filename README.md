@@ -7,7 +7,7 @@ standalone client for Mutlucell's XML SMS gateway that you can use without the f
 package [ardakilic/mutlucell](https://github.com/Ardakilic/laravel-mutlucell-sms). This is an independent community
 package and is not affiliated with Mutlucell.
 
-> **Beta notice.** Laravel Rust (`laravel-rust` 0.1.x) is pre-1.0 and its API may change. All framework code in this
+> **Beta notice.** Laravel Rust (`laravel-rust` 0.1.x and 0.2.x) is pre-1.0 and its API may change. All framework code in this
 > crate lives in the `integration` module behind the `laravel` feature, so a framework change only touches that
 > layer. The client, message builder and phone normalization do not depend on the framework.
 
